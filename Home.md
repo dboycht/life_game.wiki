@@ -1,6 +1,6 @@
 Welcome to the life_game wiki!
 # 生命游戏(Game Of Life)
-
+![](img.png)
 ## 介绍
 通常是指**康威生命游戏**, 是由剑桥大学约翰·何顿·康威设计的计算机程序。 
 在此为康威先生默哀.
