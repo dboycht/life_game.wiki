@@ -1,1 +1,0 @@
-![](https://github.com/chenghaotian/life_game/blob/main/img.png?raw=true)
